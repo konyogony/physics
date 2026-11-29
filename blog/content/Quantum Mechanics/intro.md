@@ -340,3 +340,209 @@ $$
 $$
 
 This means that $M_p = G_N^{-1/2} \hbar^{1/2} c^{1/2}$, and when we evaluate it, we get $2.18 \times 10^{-8}kg$. Comparing this to the mass of a proton ($1.67\times 10^{-27}$) we can see that we do not need to know quantum gravity to study nuclear physics.
+
+## Question 3
+
+### (a)(i): Energy and frequency of a photon of visible light.
+
+We know that energy for a photon is given by $E=h\nu$, where $\nu$ is the frequency. We also know that $\lambda\nu=c$, and when the two are combined we get $E=hc/ \lambda$. We are given that the wavelength of visible light is $400-700\,nm$ and $h=6.63\times 10^{-27}erg\cdot s$.
+
+By plugging in we can find both frequency and energy:
+
+$$
+\nu_p = \frac{c}{\lambda} = \frac{2.99\times 10^{10}}{5.5\times 10^{-5}} = 5.44\times 10^{14} Hz \\
+E_{p} = h\nu_p = 6.63\times 10^{-27} \cdot 5.44\times 10^{14} = 3.61 \times 10^{-12} erg \\
+$$
+
+### (a)(ii): Microwaves.
+
+A microwave operates at $2.5 GHz$ and at a power of $7.5\times 10^{9} erg/s$. How many photons can it emmit per second?
+
+$$
+P = \frac{E}{t} \\
+7.5\times 10^{9} = \frac{E}{1} \\
+E = 7.5\times 10^{9} erg
+$$
+
+The general formula for the number of photons emmitted is $n=P/E$, or $n=P/h\nu = P\lambda/hc$.
+Since each photon carries distinct packet of energy, we can divide one by the other to find the number of photons emmitted.
+
+$$
+n=\frac{P}{h\nu} = \frac{7.5\times 10^9}{6.63\times 10^{-27} \cdot 2.5\times 10^9} = 4.52\times 10^{26} \,\, \text{photons}/s
+$$
+
+| Appliance       | Power / erg/s    | Frequency / Hz     | Wavelength / nm | Number of Photons / s |
+| --------------- | ---------------- | ------------------ | --------------- | --------------------- |
+| Microwave       | $7.5\times 10^9$ | $2.5\,\times 10^9$ | --              | $4.52\times 10^{26}$  |
+| Low-Power Laser | $10^4 $          | --                 | $633\,$         | $3.19\times 10^{15}$  |
+| Cell Phone      | $4\times 10^6$   | $850\,\times 10^6$ | --              | $7.10\times 10^{23}$  |
+
+### (a)(iii): Temperature changes
+
+Find the number of microwave photons required to warm a glass of 200ml of water by $10^{\circ}C$.
+
+From my light thermodynamics knowledge, I can recall that $E=mc\Delta \theta$. Here, $\Delta \theta$ would be $10$, since the change in Kelvin is same as change in Celsius; specific heat capacity of water is $4.18\times 10^7 \frac{erg}{gK}$; mass would be $200g$, since $1g\approx 1ml$.
+
+Hence, energy required is:
+
+$$
+E=mc\Delta \theta = (200) \cdot (4.18\times 10^7) \cdot (10) = 8.36\times 10^{10} \,erg
+$$
+
+We know that each microwave photon carries an energy of $E=h\nu$ which would be equal to $E= 6.63\times 10^{-27} \cdot 2.5\times 10^9 = 1.66\times 10^{-17}erg$.
+
+Hence, we would require $8.36\times 10^{10} / 1.66\times 10^{-17} = 5.04\times 10^{27}$ photons.
+
+### (a)(iv): Classical wave
+
+At a given power of an electromagnetic wave, do you expect a classical wave description to work better for radio frequencies, or for X-rays?
+
+For a given power of an electromagnetic wave, I would expect a classical wave description to work better for radio frequencies. This is because it would be further away from the Planck's scale, limiting the effects of quantum mechanics.
+
+### (b)(i): Wavelength of everyday objects
+
+From de Brogile equations we know that $E=h\nu$, as well as $E=pc$. We can say that $E=hc/\lambda \Longrightarrow pc=hc/\lambda$, meaning $p=h/\lambda \Longrightarrow \lambda = h/p$. Hence we can assign a wavelength to any object with momentum $p$.
+
+Take, for example, a car of mass $2$ metric tonnes ($2000\,kg$) travelling at a speed of $22\, ms^{-1}$. $p=mv \Longrightarrow p=2000\cdot 22 = 44000\,kgms^{-1}$.
+Then, we can use $\lambda = h/p$ and get that $\lambda = (6.63\times 10^{-34})/44000 = \boxed{1.5\times 10^{-38} \, m}$.
+
+### (b)(ii): Marble
+
+A marble of mass $10\,g$ moving at $10 \, cms^{-1}$.
+
+Calculate wavelength, $\lambda = h / p \Longrightarrow \lambda = (6.63\times 10^{-34} / (10/1000  \cdot 10/100) = \boxed{6.63\times 10^{-31} \, m}$
+
+### (b)(iii): Smoke particle
+
+A smoke particle of diameter $10^{-5}\,cm$ and a density of $0.2\,g/cm^3$ which is jolsted about by air molecules at room temp ($300K$), assuming that particle has the same translational kinetic energy as the thermal average of the air molecules ($E_k = \frac{3}{2} k_B T, k_b = 1.38\times 10^{-16}\,erg/K$).
+
+Although that last part sounds very complicated, it just means that KE of the air molecules would be transfered to the smoke particle following that relation.
+
+Let us first work out the mass. $\rho = m/V \Longrightarrow m = V\cdot \rho$. This means that $m=\frac{4}{3}\pi (d/2)^3 \cdot \rho$.
+
+$$
+E_k = \frac{1}{2}mv^2 \\
+\frac{2E_k}{m} = v^2 \\
+\sqrt{\frac{2E_k}{m}} = v \\
+\Longrightarrow p = m\sqrt{\frac{2E_k}{m}} \\
+p = m\sqrt{\frac{2\frac{3}{2}k_B T}{m}} \\
+p = m\sqrt{\frac{3k_B T}{m}} \\
+p = m\sqrt{\frac{3k_B T}{m}} \\
+p = \frac{4}{3}\pi(\frac{d}{2})^3 \rho \sqrt{\frac{3k_B T}{\frac{4}{3}\pi(\frac{d}{2})^3 \rho}} \\
+p = 3.61 \times 10^{-15}\, gcms^{-1}
+$$
+
+Then, substituting into $\lambda = h/p$, we get $\lambda = \boxed{1.84\times 10^{-12}\,cm}$.
+
+### (b)(iv): Rubidium atom
+
+A $^{87}Rb$ atom that has been laser cooled to a tempaerature of $T = 100\,\mu K$.
+
+Since we assume same kinetic energy formulation, we can directly jump to:
+
+$$
+p = m \sqrt{\frac{3k_b T}{m}}
+$$
+
+The mass of a $^{87}Rb$ would be $86.9u$, where $u = 1.66\times 10^{-24} g$.
+
+$$
+p = 86.9 \cdot 1.66\times 10^{-24} \sqrt{\frac{3k_b (100\times 10^{-6})}{86.9 \cdot 1.66\times 10^{-24}}} \\
+p = 2.44 \times 10^{-21}\, gcms^{-1}
+$$
+
+Then, $\lambda = \boxed{2.71\times 10^{-10}\,cm}$.
+
+## Question 4
+
+### (a): Double slit
+
+Electron with momentum $p$ fall normally on a pair of slits separated by distance $d$. What is the distance $w$ between adjacent maxima of the interference fringe pattern formed on a screen distance D beyond the slits?
+
+First, draw out the diagram:
+
+```tikz
+\begin{scope}[>=Stealth, line cap=round, line join=round]
+
+  \def\D{3.8}
+  \def\dHalf{2.2}
+  \def\thetaDeg{26}
+
+  \pgfmathsetmacro{\bx}{-0.22}
+  \pgfmathsetmacro{\bw}{0.14}
+  \pgfmathsetmacro{\ym}{\dHalf/2}
+  \pgfmathsetmacro{\rx}{\D+0.22}
+  \pgfmathsetmacro{\wy}{\D*tan(\thetaDeg)}
+  \pgfmathsetmacro{\wym}{\wy/2}
+
+  \coordinate (Origin)    at (0, 0);
+  \coordinate (Top)       at (0, \dHalf);
+  \coordinate (Bottom)    at (0, -\dHalf);
+  \coordinate (DPoint)    at (\D, 0);
+  \coordinate (ScreenHit) at (\D, \wy);
+  \coordinate (RayEnd)    at ({\D+0.8}, {(\D+0.8)*tan(\thetaDeg)});
+  \coordinate (Foot)      at ($(Origin)!(Top)!(RayEnd)$);
+
+  \draw[thick] (0, -2.8) -- (0, 3.6);
+  \draw[thick] (\D, -3.2) -- (\D, 4.2);
+
+  \foreach \y in {-\dHalf, 0, \dHalf} {
+    \draw[thick] (-0.15, \y) -- (0.15, \y);
+  }
+
+  \draw[thick] (Origin) -- (DPoint)
+    node[midway, below=3pt] {$D$};
+  \draw[thick] (Origin) -- (RayEnd);
+  \draw[thick] (Top) -- (Foot);
+
+  \coordinate (RA1) at ($(Foot)!0.24cm!(Top)$);
+  \coordinate (RA2) at ($(Foot)!0.24cm!(Origin)$);
+  \coordinate (RA3) at ($(RA1)+(RA2)-(Foot)$);
+  \draw[thick] (RA1) -- (RA3) -- (RA2);
+
+  \draw[thick, ->] (0.8, 0) arc (0:\thetaDeg:0.8);
+  \node at ({\thetaDeg/2}:1.12) {$\theta$};
+
+  \draw[thick]
+    (\bx, 0) .. controls (\bx-\bw, 0) and (\bx-\bw, 0.08) .. (\bx-\bw, 0.22)
+    -- (\bx-\bw, \ym-0.22)
+    .. controls (\bx-\bw, \ym-0.08) and (\bx-\bw, \ym) .. (\bx-2*\bw, \ym)
+    .. controls (\bx-\bw, \ym) and (\bx-\bw, \ym+0.08) .. (\bx-\bw, \ym+0.22)
+    -- (\bx-\bw, \dHalf-0.22)
+    .. controls (\bx-\bw, \dHalf-0.08) and (\bx-\bw, \dHalf) .. (\bx, \dHalf);
+  \node[left] at (\bx-2*\bw-0.08, \ym) {$\displaystyle\frac{d}{2}$};
+
+  \draw[thick]
+    (\rx, 0) .. controls (\rx+\bw, 0) and (\rx+\bw, 0.08) .. (\rx+\bw, 0.22)
+    -- (\rx+\bw, \wym-0.22)
+    .. controls (\rx+\bw, \wym-0.08) and (\rx+\bw, \wym) .. (\rx+2*\bw, \wym)
+    .. controls (\rx+\bw, \wym) and (\rx+\bw, \wym+0.08) .. (\rx+\bw, \wym+0.22)
+    -- (\rx+\bw, \wy-0.22)
+    .. controls (\rx+\bw, \wy-0.08) and (\rx+\bw, \wy) .. (\rx, \wy);
+  \node[right] at (\rx+2*\bw+0.08, \wym) {$w$};
+
+\end{scope}
+```
+
+We can see that from the center to one of the slits we form a right angle traingle, from which we can make the connection $\frac{d}{2}\cos{\phi}=\frac{\lambda}{2}$, where $\phi = 90-\theta$. Then, we can re-write that in terms of $\theta$ as $d\sin{\theta}=\lambda$.
+
+Afterwards, we can see that $w$ is the separation between two maxima, but it also forms a right angle triangle giving us $\tan{\theta}=\frac{w}{D}$. Afterwards, we have to write $\tan{\theta}$ in terms of $d,\lambda$:
+
+$$
+w=D\tan{\theta}\\
+w=D\frac{\sin{\theta}}{\cos{\theta}}\\
+w=D \frac{\lambda}{d} \frac{1}{\sqrt{1-\sin^2{\theta}}}\\
+w=D \frac{\lambda}{d} \frac{d}{\sqrt{d^2-\lambda^2}}\\
+w=D \frac{\lambda}{\sqrt{d^2-\lambda^2}}\\
+$$
+
+Afterwards, we can use $\lambda=h/p$:
+
+$$
+w=D \frac{\lambda}{\sqrt{d^2-\lambda^2}}\\
+w=D \frac{\frac{h}{p}}{\sqrt{d^2-(\frac{h}{p})^2}}\\
+w=\frac{Dh}{p\sqrt{d^2-\frac{h^2}{p^2}}}\\
+w=\frac{Dh}{\sqrt{p^2d^2-h^2}}\\
+$$
+
+This result does not use the small angle approximation.
