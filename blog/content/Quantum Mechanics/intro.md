@@ -744,3 +744,7 @@ $$
 $$
 
 Uncertainty principle derived! (kinda)
+
+# Conclusion
+
+Over the course of a week, I have truly spent alot of time wrapping my brain around concepts and practicing the problem set. I think I am capable with the basics and ready to move on. I have asked AI to mark my work, got around 85%. Most of my error come from unit errors when converting between CGS and SI units... I will not do corrections here, since I want my work to remain in its original state. I will see you all next week with more lectures and problem sets.
