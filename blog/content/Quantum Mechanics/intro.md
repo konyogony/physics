@@ -321,7 +321,7 @@ Then we can directly compare this to the speed of light $[c]=ms^{-1} \Longrighta
 
 This means that $[G_N \hbar c^{-3}] = m^2$ and hence $L_p = G_{N}^{1/2} \hbar^{1/2}c^{-3/2}$.
 
-### (b)(ii) Comparing Planck's scale to 1f
+### (b)(ii) Comparing Planck's scale to 1fm
 
 By using $L_p = G_{N}^{1/2} \hbar^{1/2}c^{-3/2}$, and plugging in $L_p = (6.67\times 10^{-11})^{1/2}(1.05\times 10^{-34})^{1/2} (3\times 10^8)^{-3/2}$ we can get that $L_p \approx 1.61 \times 10^{-35} m$.
 
@@ -356,7 +356,7 @@ $$
 
 ### (a)(ii): Microwaves.
 
-A microwave operates at $2.5 GHz$ and at a power of $7.5\times 10^{9} erg/s$. How many photons can it emmit per second?
+A microwave operates at $2.5 GHz$ and at a power of $7.5\times 10^{9} erg/s$. How many photons can it emit per second?
 
 $$
 P = \frac{E}{t} \\
@@ -364,8 +364,8 @@ P = \frac{E}{t} \\
 E = 7.5\times 10^{9} erg
 $$
 
-The general formula for the number of photons emmitted is $n=P/E$, or $n=P/h\nu = P\lambda/hc$.
-Since each photon carries distinct packet of energy, we can divide one by the other to find the number of photons emmitted.
+The general formula for the number of photons emitted is $n=P/E$, or $n=P/h\nu = P\lambda/hc$.
+Since each photon carries distinct packet of energy, we can divide one by the other to find the number of photons emitted.
 
 $$
 n=\frac{P}{h\nu} = \frac{7.5\times 10^9}{6.63\times 10^{-27} \cdot 2.5\times 10^9} = 4.52\times 10^{26} \,\, \text{photons}/s
@@ -401,7 +401,7 @@ For a given power of an electromagnetic wave, I would expect a classical wave de
 
 ### (b)(i): Wavelength of everyday objects
 
-From de Brogile equations we know that $E=h\nu$, as well as $E=pc$. We can say that $E=hc/\lambda \Longrightarrow pc=hc/\lambda$, meaning $p=h/\lambda \Longrightarrow \lambda = h/p$. Hence we can assign a wavelength to any object with momentum $p$.
+From de Broglie equations we know that $E=h\nu$, as well as $E=pc$. We can say that $E=hc/\lambda \Longrightarrow pc=hc/\lambda$, meaning $p=h/\lambda \Longrightarrow \lambda = h/p$. Hence we can assign a wavelength to any object with momentum $p$.
 
 Take, for example, a car of mass $2$ metric tonnes ($2000\,kg$) travelling at a speed of $22\, ms^{-1}$. $p=mv \Longrightarrow p=2000\cdot 22 = 44000\,kgms^{-1}$.
 Then, we can use $\lambda = h/p$ and get that $\lambda = (6.63\times 10^{-34})/44000 = \boxed{1.5\times 10^{-38} \, m}$.
@@ -414,9 +414,9 @@ Calculate wavelength, $\lambda = h / p \Longrightarrow \lambda = (6.63\times 10^
 
 ### (b)(iii): Smoke particle
 
-A smoke particle of diameter $10^{-5}\,cm$ and a density of $0.2\,g/cm^3$ which is jolsted about by air molecules at room temp ($300K$), assuming that particle has the same translational kinetic energy as the thermal average of the air molecules ($E_k = \frac{3}{2} k_B T, k_b = 1.38\times 10^{-16}\,erg/K$).
+A smoke particle of diameter $10^{-5}\,cm$ and a density of $0.2\,g/cm^3$ which is jostled about by air molecules at room temp ($300K$), assuming that particle has the same translational kinetic energy as the thermal average of the air molecules ($E_k = \frac{3}{2} k_B T, k_b = 1.38\times 10^{-16}\,erg/K$).
 
-Although that last part sounds very complicated, it just means that KE of the air molecules would be transfered to the smoke particle following that relation.
+Although that last part sounds very complicated, it just means that KE of the air molecules would be transferred to the smoke particle following that relation.
 
 Let us first work out the mass. $\rho = m/V \Longrightarrow m = V\cdot \rho$. This means that $m=\frac{4}{3}\pi (d/2)^3 \cdot \rho$.
 
@@ -436,7 +436,7 @@ Then, substituting into $\lambda = h/p$, we get $\lambda = \boxed{1.84\times 10^
 
 ### (b)(iv): Rubidium atom
 
-A $^{87}Rb$ atom that has been laser cooled to a tempaerature of $T = 100\,\mu K$.
+A $^{87}Rb$ atom that has been laser cooled to a temperature of $T = 100\,\mu K$.
 
 Since we assume same kinetic energy formulation, we can directly jump to:
 
@@ -457,7 +457,7 @@ Then, $\lambda = \boxed{2.71\times 10^{-10}\,cm}$.
 
 ### (a): Double slit
 
-Electron with momentum $p$ fall normally on a pair of slits separated by distance $d$. What is the distance $w$ between adjacent maxima of the interference fringe pattern formed on a screen distance D beyond the slits?
+Electrons with momentum $p$ fall normally on a pair of slits separated by distance $d$. What is the distance $w$ between adjacent maxima of the interference fringe pattern formed on a screen distance D beyond the slits?
 
 First, draw out the diagram:
 
@@ -524,7 +524,7 @@ First, draw out the diagram:
 \end{scope}
 ```
 
-We can see that from the center to one of the slits we form a right angle traingle, from which we can make the connection $\frac{d}{2}\cos{\phi}=\frac{\lambda}{2}$, where $\phi = 90-\theta$. Then, we can re-write that in terms of $\theta$ as $d\sin{\theta}=\lambda$.
+We can see that from the center to one of the slits we form a right angle triangle, from which we can make the connection $\frac{d}{2}\cos{\phi}=\frac{\lambda}{2}$, where $\phi = 90-\theta$. Then, we can re-write that in terms of $\theta$ as $d\sin{\theta}=\lambda$.
 
 Afterwards, we can see that $w$ is the separation between two maxima, but it also forms a right angle triangle giving us $\tan{\theta}=\frac{w}{D}$. Afterwards, we have to write $\tan{\theta}$ in terms of $d,\lambda$:
 
@@ -546,3 +546,201 @@ w=\frac{Dh}{\sqrt{p^2d^2-h^2}}\\
 $$
 
 This result does not use the small angle approximation.
+
+### (b): Calculating $\lambda, w$
+
+We are given that an electron is accelerated through a $50kV$ potential towards two slits separated by $d=2\times 10^{-4}\,cm$, then detected on a screen $D=35\,cm$ beyond the slits. Calculate the de Broglie wavelength and fringe spacing.
+
+Recall electric field is given as the force per unit positive charge, and acknowledge that the distance between two electrodes is unknown ($\Delta s$).
+
+$$
+\vec{E}=\frac{\vec{F}}{q}\\
+\vec{E}q=m\vec{a}\\
+\frac{\Delta V}{\Delta s}\frac{q}{m}=\vec{a}\\
+$$
+
+Then, recall our equations of motion under constant acceleration. Additionally, make an assumption that electron started from rest, although that is not realistically possible.
+
+$$
+v^2 = u^2+2as\\
+v^2 = 0^2+2\frac{\Delta V}{\Delta s}\frac{q}{m}\Delta s\\
+v^2 = \frac{2q\Delta V}{m}\\
+v = \sqrt{\frac{2q\Delta V}{m}}\\
+$$
+
+We can then substitute this into our momentum equation:
+
+$$
+p=mv\\
+p=m\sqrt{\frac{2q\Delta V}{m}}\\
+p=\sqrt{2mq\Delta V}
+$$
+
+The question first asked to calculate de Broglie wavelength $\lambda$:
+
+$$
+\lambda = \frac{h}{p}\\
+\lambda = \frac{h}{\sqrt{2m\left|q\right|\Delta V}}\\
+\lambda = \frac{6.63\times 10^{-34}}{\sqrt{2(9.11\times 10^{-31})(1.6\times 10^{-19})(50000)}}\\
+\lambda = \boxed{5.49\times 10^{-12}\,m}
+$$
+
+We can also calculate the fringe spacing $w$ using the formula we derived in (a):
+
+$$
+w=\frac{Dh}{\sqrt{p^2d^2-h^2}}\\
+w=\frac{Dh}{\sqrt{(\sqrt{2mq\Delta V})^2d^2-h^2}}\\
+w=\frac{Dh}{\sqrt{2mq\Delta Vd^2-h^2}}\\
+w=\frac{(35\times 10^{-2})(6.63\times 10^{-34})}{\sqrt{(\sqrt{2(9.11\times 10^{-31})(1.6\times 10^{-19})(50000)})^2(2\times 10^{-6})^2-(6.64\times 10^{-34})^2}}\\
+w=\frac{(35\times 10^{-2})(6.63\times 10^{-34})}{\sqrt{2(9.11\times 10^{-31})(1.6\times 10^{-19})(50000)(2\times 10^{-6})^2-(6.64\times 10^{-34})^2}}\\
+w=\boxed{961\times 10^{-9}\,m \approx 960\, nm}
+$$
+
+### (c): Scaled up
+
+What values would $d$, $D$, and $w$ take if Jönsson’s apparatus were simply scaled up for use with visible light rather than electrons?
+
+Since this question is not physically possible unless the scale is linear for every single variable, let us calculate the ratio between the de Broglie wavelength of visible light and electrons ($\lambda_e = 5.49\times 10^{-12}\,m$). We know that light falls in the region of $400-700 \,nm$, when taking the average, we can say that the wavelength of visible light is $500\,nm$.
+We can also say that the de Broglie wavelength is comparable to the normal wavelength. Calculate the ratio: $550\times 10^{-9} / 5.49\times 10^{-12} = 100182$. This means we would have to scale everything up by nearly $100,000$ times.
+
+| Variable              | Electron Scale          | Visible light scale     |
+| --------------------- | ----------------------- | ----------------------- |
+| Fringe Separation $w$ | $961\times 10^{-9}\,m$  | $96.3\times 10^{-3}\,m$ |
+| Slit Separation $d$   | $2\times 10^{-6} \,m$   | $200\times 10^{-3}\,m$  |
+| Screen Distance $D$   | $35 \times 10^{-2} \,m$ | $35.1\times 10^{3}\,m$  |
+
+35 kilometers is insane...
+
+## Question 5: Electron Diffraction
+
+### (a): Watch a video on matter waves
+
+You can watch the video [here](https://www.youtube.com/watch?v=cx-7FAEV6AM&). It is pretty old and slow, but explains stuff quite clearly.
+
+We are first introduced to the concept of diffraction, which happens both in electron microscopy and simple light. We already know that light comes in photons, but it appears that so do the electrons.
+
+We are also shown that by having slits, we can separate the wavelengths. We want to do same for electrons, and after a few measurements it turns out we need the spacing to be roughly equal to the diameter of an atom. This is provided by the gaps between atoms in a crystalline solid.
+
+We are then shown that the crystal is able to produce similar diffraction patterns. This experiment has been repeated with different apparatus, particles and solids. Each produce a certain pattern. A more diverse solid correlates to a more diverse diffraction.
+
+### (b): Diagonal Lines
+
+On the 12:59 mark we can see that diagonal lines appear when we have vertical and horizontal grating and we send towards it. Why?
+
+Since we have two gratings, one vertical and one horizontal. We will have them pushing light into the horizontal and vertical directions. These form bright fringes along the axis. However, nothing is stopping the light from passing through both at the same time. This means that it will shift both vertically AND horizontally, forming a diagonal line.
+Since the spacing is constant in a solid, we will see that $\Delta y/\Delta x=\tan{\theta}$, which works out to $\arctan{1}=\theta=\pi/4$.
+
+Note: I am horrible at $\LaTeX$ diagrams, hence AI made them for me:
+
+```tikz
+\begin{scope}[>=Stealth, line cap=round, line join=round]
+  \def\gx{-3.3}
+  \def\gs{0.9}
+  \draw[thick] (\gx-\gs, -\gs) rectangle (\gx+\gs, \gs);
+  \foreach \i in {-0.6, -0.3, 0, 0.3, 0.6} {
+    \draw (\gx+\i, -\gs) -- (\gx+\i, \gs);
+    \draw (\gx-\gs, \i) -- (\gx+\gs, \i);
+  }
+  \node[below] at (\gx, -\gs-0.25) {Crossed gratings};
+  \draw[thick, ->] (-2.1, 0) -- (-0.9, 0);
+  \begin{scope}[shift={(1.8, 0)}]
+    \draw[thin] (-2.3, 0) -- (2.3, 0);
+    \draw[thin] (0, -2.3) -- (0, 2.3);
+    \draw[thick, dashed] (-2.2, -2.2) -- (2.2, 2.2);
+    \foreach \ix in {-2, -1, 0, 1, 2} {
+      \foreach \iy in {-2, -1, 0, 1, 2} {
+        \fill (\ix, \iy) circle (2.2pt);
+      }
+    }
+    \draw[thick] (0, 0) -- (1, 0)
+      node[midway, below=3pt] {$\Delta x$};
+    \draw[thick, dashed] (1, 0) -- (1, 1)
+      node[midway, right=3pt] {$\Delta y$};
+    \draw[thick, ->] (0.52, 0) arc (0:45:0.52);
+    \node at (22.5:0.74) {$\theta$};
+    \node[below] at (0, -2.3-0.25) {Screen pattern};
+  \end{scope}
+\end{scope}
+```
+
+### (c): Electrons at a nickel crystal.
+
+An electron was directed into a Nickel crystal at a 90 degree incident angle and a detector was placed at an angle $\theta$ from the beam. When the electrons accelerated by a voltage of $54V$, a strong reflection was observed into an angle of $\theta=50\deg$.
+Use de Broglie relation and Bragg's relation, compute the lattice spacing in the nickel crystal. How does this compare with the value ($0.215\,nm$) measured by X-ray diffraction experiments.
+
+We can first compute the electrons momentum. Let us follow the energy approach this time.
+
+$$
+\Delta W = q \Delta V\\
+E_k=q\Delta V\\
+\frac{1}{2}mv^2=q\Delta V\\
+\frac{1}{2}\frac{p^2}{m}=q\Delta V\\
+p^2=2mq\Delta V\\
+p=\sqrt{2mq\Delta V}\\
+$$
+
+We can use the values provided.
+
+$$
+p = \sqrt{2\cdot 9.11\times 10^{-31} \cdot 1.6\times 10^{-19} \cdot 54} \\
+p = \boxed{3.97\times 10^{-24} \,kgms^{-1}}
+$$
+
+We can then find the de Broglie wavelength:
+
+$$
+\lambda = \frac{h}{p}\\
+\lambda = \frac{6.63\times 10^{-34}}{3.97\times 10^{-24}}\\
+\lambda = 1.67\times 10^{-10} \, m
+$$
+
+The Bragg's relation is given by $n\lambda=2d\sin{\theta}$. I did not know about this relation, so I looked it up and watched a few videos on it. The relation is used to find the lattice spacing $d$ between the atoms. The equation is very similar to the grating formula, however in this example we have layers of solid, hence we get twice the distance ($d\sin{\theta}$).
+Then applying the relation we can calculate:
+
+$$
+n\lambda=2d\sin{\theta}\\
+\frac{n\lambda}{2\sin{\theta}}=d\\
+d=\frac{1.67\times 10^{-10}}{2\cdot \sin{50\deg}}\\
+d=1.10\times 10^{-10}\,m
+$$
+
+Finding the ratio between X-Rays and electrons: $0.215\times 10^{-9} / 1.10\times 10^{-10} = 1.97$. X-Rays appear to require twice the spacing in the solid as the electron does. Pretty similar.
+
+## Question 6: Single-slit diffraction and uncertainty
+
+### (a): Width
+
+Visible light with wavelength $\lambda$ is incident from a distant source onto a single slit of width $\delta x$. The direction of propagation is $z$, and the direction transverse to it is $x$. Assume $\delta x \gg \lambda$.
+
+Turns out that a single slit can be modeled nearly identical to a double slit! We can say that in between the opening we have travelled a distance $\delta x / 2$ and if we extend a line from the very edge to the screen and a line from the middle to the screen, we can see that they are parallel.
+We can form a right angle triangle and see that $\frac{\delta x}{2}\sin{\theta}=\frac{\lambda}{2}$. In this question, however, we will use the small-angle approximation because the source is so far away. Hence, $\delta x \theta = \lambda$.
+
+Next, we can draw a straight line and form another right angle triangle, now giving us $\frac{w}{D}=\tan{\theta}$. This can be simplified to $\frac{w}{D}=\frac{\lambda}{\delta x}$. This gives us that $\boxed{w=D\lambda / \delta x}$.
+
+### (b): Momentum
+
+Light beam after the slit comprises of a large number of photons with a range of values of transverse momentum. Due to this range, different photons hit the screen at different points. Using knowledge of $w$, estimate the range of transverse values of momentum $\delta p_x$, assuming $\delta p_x \ll p$.
+
+I got really stuck on this one. The wording really confused me. I had to look at the answer. It turned out to be pretty simple. The photons with greatest transverse momentum is the one at the edge. We can say that the direction of their motion is $\theta = \delta p_x / p$.
+Combined with $\tan{\theta} \approx \theta \approx \frac{w}{D}$, we can see that $w/D=\delta p_x / p \Longrightarrow \delta p_x = pw/D$.
+
+### (c): Uncertainty.
+
+We know that uncertainty in the x-position is $\delta x$ and in transverse momentum to be $\delta p_x$. Use relation $E=h\nu=hc/\lambda$ and $E=pc$, to show $\delta x \cdot \delta p_x \sim h$.
+
+Using the relation equations we can work out $p\lambda = h$. Then, recall our $\delta p_x$ & $\delta x$:
+
+$$
+\delta p_x = \frac{wp}{D} \\
+\delta x = \frac{D\lambda}{w} \\
+$$
+
+Combine the two:
+
+$$
+\delta p_x \cdot \delta x = \frac{wp}{D} \cdot \frac{D\lambda}{w} \\
+\delta p_x \cdot \delta x = p \cdot \lambda \\
+\delta p_x \cdot \delta x = h
+$$
+
+Uncertainty principle derived! (kinda)
