@@ -162,3 +162,73 @@ $$
 $$
 
 You can see that the probability density of the combined function is equal to the probability density of each of the individuals plus the interference term that forms when an object is in a superposition between $\psi_1$ and $\psi_2$.
+
+# Momentum, Uncertainty and Expectations
+
+This section will be about [Lecture 4](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/resources/lecture-4/) where we will explore how we represent uncertainty, momentum and expected values in Quantum Mechanics.
+
+Let us start off simple by looking at probability. We know that the expected value $E(X)$ of a random variable $X$ can be defined as $E(X) = \sum x \cdot P(X=x)$. We can extend this to the continous domain, where we would write $E(X)$ as $E(X) = \int^{x_1}_{x_2} dx \, x \, f(x)$ where $f(x)$ is the probability density function.
+
+In quantum mechanics, we would write the expected value of $\langle \, x \, \rangle$ in terms of the wave function $\psi(x)$ to be as follows.
+
+$$
+\langle \, x \, \rangle = \int^{+\infty}_{-\infty} \, dx \, x \, \left| \psi(x) \right|^2 \\
+\langle \, x \, \rangle = \int^{+\infty}_{-\infty} \, dx \, x \, \psi(x)^* \psi(x) \\
+$$
+
+We now also want to look at variance and standard deviation. From probability we know that the variance $Var(X)$ for a random variable $X$ would be defined as $Var(X) = E(X^2)-E(X)$. For quantum mechanics, we would call this 'standard deviation' which sounds counter-intuitive but is the appropriate naming scheme for this example.
+It would be defined as $\Delta x^2$ in the following format.
+
+$$
+\Delta x^2 = \langle \, x^2 \, \rangle - \langle \, x \, \rangle^2
+$$
+
+This is also where we can get the uncertainty $\Delta x$ which they call deviation, but is in fact standard deviation according to the 9231 CIE syllabus. This uncertainty is what is used in the Heisenberg's uncertainty relation $\Delta x\, \Delta p \ge \hbar / 2$.
+
+Now, let us define the expected value for momentum in terms of $x$ and $\psi(x)$. One would expect it to follow the relation below.
+
+$$
+\langle \, p \, \rangle = \int_{-\infty}^{+\infty} dx \, p(x) \, \psi(x)^* \psi(x)
+$$
+
+But it is not quite possible to define $p(x)$? It is not quite possible, hence we have to choose a different approach.
+
+We can recall that $p=\hbar k$, where $k= 2\pi / \lambda$. Now, let us assume a wavefunction $\psi(x)=e^{ikx}$.
+First, take the derivative of that wavefunction with respect to $x$:
+
+$$
+\psi(x)=e^{ikx}\\
+\frac{\partial}{\partial x} \psi(x)= \frac{\partial}{\partial x} e^{ikx}\\
+\frac{\partial}{\partial x} \psi(x)= ik\, e^{ikx}\\
+$$
+
+We can see a similarity with the constant that appears infront of the exponent to our momentum $p=\hbar k$.
+
+$$
+\frac{\partial}{\partial x} \psi(x)= ik\, e^{ikx}\\
+\frac{\hbar}{i}\frac{\partial}{\partial x} \psi(x)=\frac{\hbar}{i} ik\, e^{ikx}\\
+\frac{\hbar}{i}\frac{\partial}{\partial x} \psi(x)=\hbar k\, e^{ikx}\\
+-i\hbar\frac{\partial}{\partial x} \psi(x)=p\, e^{ikx}\\
+$$
+
+We can see that we have _'derived'_ a relation for momentum in terms of derivatives, $\hbar$ and $i$. We can also see that the $e^{ikx}$ term does not change, so we can re-write this further and express the term on the left as an operator.
+
+$$
+\boxed{\hat{P} = -i\hbar \frac{\partial}{\partial x}}
+$$
+
+This operator $\hat{P}$ can act on functions, transforming them to acquire the momentum $p$.
+
+$$
+\hat{P}\,\psi(x) = p\, \psi(x)
+$$
+
+There is also another way to approach this, which would result in the same effect using translations and the conservation of momentum, however, I do not feel like that was too relevant to this content.
+
+Let us now rewrite the expected value of $p$ as the following integral.
+
+$$
+\langle \, p \, \rangle = \int_{-\infty}^{+\infty} dx \,   \psi(x)^* \hat{P}\, \psi(x)\\
+\langle \, p \, \rangle = \int_{-\infty}^{+\infty} dx \, \psi(x)^*  \left( -i\hbar \frac{\partial}{\partial x} \psi(x) \right)\\
+\langle \, p \, \rangle = -i\hbar \int_{-\infty}^{+\infty} dx \, \psi(x)^* \frac{\partial \psi(x)}{\partial x} \\
+$$
