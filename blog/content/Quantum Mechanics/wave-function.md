@@ -167,7 +167,7 @@ You can see that the probability density of the combined function is equal to th
 
 This section will be about [Lecture 4](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/resources/lecture-4/) where we will explore how we represent uncertainty, momentum and expected values in Quantum Mechanics.
 
-Let us start off simple by looking at probability. We know that the expected value $E(X)$ of a random variable $X$ can be defined as $E(X) = \sum x \cdot P(X=x)$. We can extend this to the continous domain, where we would write $E(X)$ as $E(X) = \int^{x_1}_{x_2} dx \, x \, f(x)$ where $f(x)$ is the probability density function.
+Let us start off simple by looking at probability. We know that the expected value $E(X)$ of a random variable $X$ can be defined as $E(X) = \sum x \cdot P(X=x)$. We can extend this to the continuous domain, where we would write $E(X)$ as $E(X) = \int^{x_1}_{x_2} dx \, x \, f(x)$ where $f(x)$ is the probability density function.
 
 In quantum mechanics, we would write the expected value of $\langle \, x \, \rangle$ in terms of the wave function $\psi(x)$ to be as follows.
 
@@ -202,7 +202,7 @@ $$
 \frac{\partial}{\partial x} \psi(x)= ik\, e^{ikx}\\
 $$
 
-We can see a similarity with the constant that appears infront of the exponent to our momentum $p=\hbar k$.
+We can see a similarity with the constant that appears in front of the exponent to our momentum $p=\hbar k$.
 
 $$
 \frac{\partial}{\partial x} \psi(x)= ik\, e^{ikx}\\
@@ -289,11 +289,11 @@ $$
 \Delta s= 3.45
 $$
 
-### (c): Two die
+### (c): Two dice
 
-We are now asked to find $\langle \, s \, \rangle $ and $\Delta s$ when we throw two die. I found an efficient way to solve this problem using probability generation functions (PGF's), which is not explicitly covered on the syllabus but remains from my 9231 CIE Further Statistics knowledge.
+We are now asked to find $\langle \, s \, \rangle $ and $\Delta s$ when we throw two dice. I found an efficient way to solve this problem using probability generating functions (PGFs), which is not explicitly covered on the syllabus but remains from my 9231 CIE Further Statistics knowledge.
 
-We can define a new variable $X$ to be the sum of the two random dice throws as $X=S+S$. The probability generation function $G_X(t)$ would be defined as $G_X(t) = G_S(t) \cdot G_S(t)$. Then, we can use $G_X(t)$ and its derivatives to find both $E(X)$ and $Var(X)$ which would correlate to the expected value and the square of uncertainty.
+We can define a new variable $X$ to be the sum of the two random dice throws as $X=S+S$. The probability generating function $G_X(t)$ would be defined as $G_X(t) = G_S(t) \cdot G_S(t)$. Then, we can use $G_X(t)$ and its derivatives to find both $E(X)$ and $Var(X)$ which would correlate to the expected value and the square of uncertainty.
 From the sample space diagram we can work out that $G_S(t)$ is defined as:
 
 $$
@@ -374,7 +374,7 @@ We know that the total probability should sum to $1$, dimensionless. We also kno
 
 ### (b): Dimension of psi-tilde(k)
 
-Now, let us look at the dimensions of $\tilde{\psi}(k)$. From the fourier transform, we can write $\tilde{\psi}(k)$ in the following way.
+Now, let us look at the dimensions of $\tilde{\psi}(k)$. From the Fourier transform, we can write $\tilde{\psi}(k)$ in the following way.
 
 $$
 \tilde{\psi}(k) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty}dx\, \psi(x)\, e^{-ikx}\\
@@ -384,7 +384,7 @@ We know that $dx$ has units of $L$ and $\psi(x)$ has units $L^{-1/2}$, whereas $
 
 ## Question 4
 
-We are given the forward and inverse fourier transform of the function $f(x)$:
+We are given the forward and inverse Fourier transform of the function $f(x)$:
 
 $$
 f(x) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} dk\,\tilde{f}(k)\,e^{ikx} \qquad \tilde{f}(k) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} dx\,f(x)\,e^{-ikx}
@@ -402,7 +402,7 @@ $$
 \hat{p} = -i\hbar \frac{\partial}{\partial x}
 $$
 
-### (a): Expectation value of monetum operator
+### (a): Expectation value of momentum operator
 
 Show that
 
@@ -410,7 +410,7 @@ $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dk\,\left|\tilde{\psi}(k)\right|^2\,\hbar k
 $$
 
-This question took a while to figure out, and I required a few hints. I got there in the end using my own logic however. We first start of with the definition given for $\langle \, \hat{p}^n \, \rangle$ where $n=1$.
+This question took a while to figure out, and I required a few hints. I got there in the end using my own logic however. We first start off with the definition given for $\langle \, \hat{p}^n \, \rangle$ where $n=1$.
 
 $$
 \langle \, (\hat{p})^1 \, \rangle = \int_{-\infty}^{+\infty}dx\,\psi^*(x)\,\hat{p}\,\psi(x)
@@ -422,13 +422,13 @@ $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dx\,\psi^*(x)\,\left( -i\hbar \frac{\partial}{\partial x}\left[\psi(x)\right] \right)
 $$
 
-Recall that we can express $\psi(x)$ using a fourier transform in terms of $\tilde{\psi}(k)$.
+Recall that we can express $\psi(x)$ using a Fourier transform in terms of $\tilde{\psi}(k)$.
 
 $$
 \psi(x) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} dk\, \tilde{\psi}(k) e^{ikx}
 $$
 
-We can then substitute $\psi(x)$ into the intrgral from before.
+We can then substitute $\psi(x)$ into the integral from before.
 
 $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dx\,\psi^*(x)\,\left( -i\hbar \frac{\partial}{\partial x}\left[\frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty}dk\, \tilde{\psi}(k) e^{ikx}\right] \right)
@@ -442,7 +442,7 @@ $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dx\,\psi^*(x)\,\left( \frac{\hbar}{\sqrt{2\pi}} \int_{-\infty}^{+\infty}dk\, \tilde{\psi}(k) \, k \, e^{ikx} \right)\\
 $$
 
-I would consider the following part to be the trickiest to see, but we can swap the integration order because everything is not stupid, continous and normalisable. The magic of this whole moving is that $e^{ikx}$ term can belong to practically any of the two integrals, so it can be mixed and matched.
+I would consider the following part to be the trickiest to see, but we can swap the integration order because everything is not stupid, continuous and normalisable. The magic of this whole moving is that $e^{ikx}$ term can belong to practically any of the two integrals, so it can be mixed and matched.
 
 $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dx \, \psi^*(x) \, \left( \frac{\hbar}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} dk \, \tilde{\psi}(k) \, k \, e^{ikx} \right)\\
@@ -455,7 +455,7 @@ $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dk \, \tilde{\psi}(k) \, k \left(  \, \frac{\hbar}{\sqrt{2\pi}}  \int_{-\infty}^{+\infty} dx \, \psi(x) \, e^{-ikx} \right)^*\\
 $$
 
-Aha! The integral on the right is not just an inverse fourier transform, giving us $\tilde{\psi}(k)$!
+Aha! The integral on the right is now just an inverse Fourier transform, giving us $\tilde{\psi}(k)$!
 
 $$
 \langle \, \hat{p} \, \rangle = \int_{-\infty}^{+\infty}dk \, \tilde{\psi}(k) \, k \left(  \, \frac{\hbar}{\sqrt{2\pi}}  \int_{-\infty}^{+\infty} dx \, \psi(x) \, e^{-ikx} \right)^*\\
@@ -499,7 +499,7 @@ $$
 
 We may try to use our previous method one-to-one, but once we get to expanding $\psi(x)$ we will quickly realise that we are not able to pull out the $\partial_x$ out of the function.
 
-Hence, we have to go back to our trusty old friend, Taylor Series. More particular, we will use the McLaurin series since the function $f(\hat{p})$ is centered around zero. For our simplisity we will also define a set of constants, where $c_r = f^{(r)}(0)/r!$
+Hence, we have to go back to our trusty old friend, Taylor Series. More particularly, we will use the Maclaurin series since the function $f(\hat{p})$ is centered around zero. For our simplicity we will also define a set of constants, where $c_r = f^{(r)}(0)/r!$
 
 $$
 f(x) \approx f(0) + \frac{f^{\prime}(0)\, x}{1} + \frac{f^{\prime\prime}(0)\, x^2}{4} + \ldots\\
@@ -563,7 +563,7 @@ $$
 \langle \, f(\hat{p}) \, \rangle= \int_{-\infty}^{+\infty} dk \, \left|\tilde{\psi}(k)\right|^2 \, \sum_{r=0}^{\infty} c_r (\hbar k)^r   \\
 $$
 
-We can recognise that the last term resembles a McLaurin series for the same function with input $f(\hbar k)$.
+We can recognise that the last term resembles a Maclaurin series for the same function with input $f(\hbar k)$.
 
 $$
 \langle \, f(\hat{p}) \, \rangle= \int_{-\infty}^{+\infty} dk \, \left|\tilde{\psi}(k)\right|^2 \, \sum_{r=0}^{\infty} c_r (\hbar k)^r   \\
