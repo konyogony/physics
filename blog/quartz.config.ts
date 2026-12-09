@@ -72,7 +72,12 @@ const config: QuartzConfig = {
             Plugin.TikzJax(),
             Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
             Plugin.Description(),
-            Plugin.Latex({ renderEngine: "katex" }),
+            Plugin.Latex({
+                renderEngine: "katex",
+                katexOptions: {
+                    strict: false,
+                },
+            }),
         ],
         filters: [Plugin.RemoveDrafts()],
         emitters: [
